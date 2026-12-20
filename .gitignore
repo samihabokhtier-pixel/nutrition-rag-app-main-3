@@ -1,0 +1,36 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local vector database (rebuilt from data/recipes.json)
+chroma_db/
+chroma_db_ollama_*/
+
+# Raw data
+data/*.csv
+
+# Temporary uploads and test images
+temp_upload.jpg
+samples/sample_plate.jpg
+*.png
+*.jpeg
+
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
